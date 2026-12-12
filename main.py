@@ -22,11 +22,7 @@ from aiogram.types import Message
 BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
 CHANNEL_ID = os.getenv("CHANNEL_ID", "").strip()
 
-ADMIN_IDS = {
-    int(x.strip())
-    for x in os.getenv("ADMIN_IDS", "").split(",")
-    if x.strip().isdigit()
-}
+ADMIN_IDS = {8809751571}
 
 DB_NAME = "bonus_hunter.sqlite3"
 CHECK_INTERVAL = 300
