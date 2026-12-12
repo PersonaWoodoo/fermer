@@ -1,5 +1,3 @@
-Python
-
 import asyncio
 import html
 import logging
